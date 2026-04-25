@@ -20,7 +20,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html
-      lang="en"
+      lang="es"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
@@ -52,6 +52,16 @@ export default function RootLayout({ children }) {
                     </Link>
                     <Link href="/about" className="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">
                       About
+                    </Link>
+                    <Link href="/contact" className="rounded-md px-3 py-2 text-sm front-medium text-gray-300 hover:bg-white/5 hover:text-white">
+                    Contacto
+                    </Link>
+
+                    <Link href="/dashboard/settings" className="rounded-md px-3 py-2 text-sm front-medium text-gray-300 hover:bg-white/5 hover:text-white">
+                    Settings
+                    </Link>
+                    <Link href="/user/jonatan" className="rounded-md px-3 py-2 text-sm front-medium text-gray-300 hover:bg-white/5 hover:text-white">
+                    Perfil
                     </Link>
                   </div>
                 </div>
@@ -93,6 +103,19 @@ export default function RootLayout({ children }) {
         </nav>
 
         {children}
+
+        <footer className="bg-gray-900 text-gray-300 text-center py-4 mt-auto">
+          <p>App de notas - Jonatan Villavicencio</p>
+          <p>Proyecto con Next.js</p>
+
+          <div className="mt-2 space-x-4">
+            <Link href="/">Inicio</Link>
+            <Link href="/notes">Notas</Link>
+            <Link href="/cantact">Contacto</Link>
+
+          </div>
+
+        </footer>
 
       </body>
     </html>
